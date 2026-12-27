@@ -11,7 +11,7 @@ A client-side Nexus addon for Guild Wars 2 that removes the Necromancer's Shroud
 - Only acts while the Shroud is active; outside the Shroud it performs no tint/audio writes and stays idle.
 - Toggle tint removal and audio muffle removal independently, even while in the Shroud.
 - Tested with Ritualist and Reaper; other Shrouds may also work. Tested in open world, multiple cities and fractals.
-- Leaves other screen effects alone: map tint effects, winter/color grading, the drunk effect and similar effects continue to play as they do in the base game.
+- Leaves other screen effects alone: map tint effects, winter/color grading, the red down-state overlay, the drunk effect and similar effects continue to play as they do in the base game.
 - Stays enabled across small game updates and disables itself safely if the current game build is not supported.
 - Automatic updates through Nexus GitHub releases.
 - English options panel with clear status lines and a manual **Refresh default audio** button.
@@ -58,6 +58,7 @@ Changes in the options panel are saved immediately and logged as `config changed
 - **Vista during the Shroud:** with the addon disabled, the default behavior is that the tint disappears but the audio muffle remains. With the addon enabled this has been normal in tests; one isolated complete audio loss at the Vista transition could not be reproduced and remains under observation.
 - **Map or audio-setting changes:** tested across several cities and maps (including Mistlock Sanctuary, Fractal of the Mists and Lion's Arch); changing maps worked without needing the button. The normal audio values refresh automatically after the next Shroud exit. If the first Shroud after a map or audio-setting change sounds wrong, leave the Shroud and press **Refresh default audio**.
 - **Toggling while in the Shroud:** if the addon already captured the normal audio values, enabling `Remove audio muffle` while in the Shroud clears the muffle immediately, just like enabling tint removal. Only a completely fresh hot-load of the addon while already inside the Shroud has no audio values yet; in that case the audio fix becomes active after the next Shroud exit (or a refresh outside the Shroud).
+- **Other tint overlays:** the red down-state overlay, the drunk effect and similar overlays keep working normally.
 - **Game updates:** ShroudCleaner checks at startup whether it still supports the current game build. If not, it switches the affected part off and says so in its options.
 
 ## Documentation
