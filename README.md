@@ -12,6 +12,7 @@ A client-side Nexus addon for Guild Wars 2 that removes the Necromancer's Shroud
 - Toggle tint removal and audio muffle removal independently, even while in the Shroud.
 - Tested with Ritualist and Reaper; other Shrouds may also work. Tested in open world, multiple cities and fractals.
 - Leaves other screen effects alone: map tint effects, winter/color grading, the drunk effect and similar effects continue to play as they do in the base game.
+- Stays active after small game updates.
 - Automatic updates through Nexus GitHub releases.
 - English options panel with clear status lines and a manual **Refresh default audio** button.
 
