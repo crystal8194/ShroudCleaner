@@ -2,7 +2,18 @@
 
 Use the [latest release](https://github.com/crystal8194/ShroudCleaner/releases/latest) if you can. Versions before 1.5.1.0 have no download.
 
-## [1.3.0.0](https://github.com/crystal8194/ShroudCleaner/releases/tag/1.3.0.0) — 2026-12-27 (current release)
+## [1.4.1.0](https://github.com/crystal8194/ShroudCleaner/releases/tag/1.4.1.0) — 2026-12-28 (current release)
+
+**The big rework.** ShroudCleaner got a new core, with a new way to detect Shroud, remove the tint and restore your sound.
+
+- **Simpler detection.** ShroudCleaner now just checks the Shroud state every frame.
+- **Reliable detection.** Entering and leaving depend only on the Shroud state. Other screen tints, such as down-state, can no longer confuse it.
+- **Fixed: muffled sound in your first Shroud after a map change.** The game fades its sound over about one second. Earlier versions saved values in the middle of such a fade and restored wrong ones. Now only the final target of each fade is saved.
+- **Less work.** Values are written only when the game has changed them, usually once per Shroud instead of every frame.
+- **Simpler and safer.** The detection logic is simpler and has fewer moving parts.
+- **Checked sound values.** Incomplete or invalid values are rejected and read again automatically. A failed read no longer overwrites good values, and a search that finds too few sound objects counts as failed.
+
+## [1.3.0.0](https://github.com/crystal8194/ShroudCleaner/releases/tag/1.3.0.0) — 2026-12-27
 
 - New option: **Remove all tints (e.g. down-state)**, off by default.
 - Audio values are only restored on entry if the audio option is on.
