@@ -2,7 +2,12 @@
 
 Use the [latest release](https://github.com/crystal8194/ShroudCleaner/releases/latest) if you can. Versions before 1.5.1.0 have no download.
 
-## [1.2.1.1](https://github.com/crystal8194/ShroudCleaner/releases/tag/1.2.1.1) — 2026-12-27 (current release)
+## [1.3.0.0](https://github.com/crystal8194/ShroudCleaner/releases/tag/1.3.0.0) — 2026-12-27 (current release)
+
+- New option: **Remove all tints (e.g. down-state)**, off by default.
+- Audio values are only restored on entry if the audio option is on.
+
+## [1.2.1.1](https://github.com/crystal8194/ShroudCleaner/releases/tag/1.2.1.1) — 2026-12-27
 
 - The red down-state tint stays visible. Only the real Shroud state activates the addon.
 
