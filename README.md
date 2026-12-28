@@ -18,7 +18,7 @@ It is intentionally lightweight and stays inside Nexus: no game files are modifi
 - Offers an optional **Remove all tints (e.g. down-state)** mode for the game's generic full-screen tint overlays, such as the red down-state overlay.
 - Uses Nexus's normal options panel and GitHub update mechanism; there is no separate app to run.
 
-Tested with Reaper and Ritualist in open world, cities and fractals. Harbinger is untested.
+Tested with Reaper and Ritualist in open world, cities and fractals. Other Shrouds (e.g. Harbinger) are untested.
 
 ## Requirements
 
@@ -43,8 +43,8 @@ The addon creates `Guild Wars 2\addons\ShroudCleaner\` for its settings and log.
 | `Remove Shroud tint` | on | Removes the full-screen tint in the Shroud. |
 | `Remove all tints (e.g. down-state)` | off | Also removes the red down-state overlay. The drunk effect and map/weather color changes are separate and are not affected. |
 | `Remove Shroud audio muffle` | on | Restores the normal audio values in the Shroud. |
-| `Refresh default audio` | button | Re-reads the normal audio values. Only outside the Shroud. |
-| `Scan again` | button | Retries the audio scan after the automatic attempts stopped; shown outside the Shroud. |
+| `Refresh default audio` | button | Re-reads the normal audio values. Shown only outside the Shroud. |
+| `Scan again` | button | Retries the audio scan after the automatic attempts stopped. Shown only outside the Shroud. |
 
 The options panel also shows the current status (`ready`, `active`, `preparing`, `disabled`, or an `unavailable ...` reason with details in the log).
 
