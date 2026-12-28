@@ -47,9 +47,9 @@ Settings are saved immediately in `addons\ShroudCleaner\ShroudCleaner.ini` (`fix
 - **First Shrouds after entering a map or fractal:** sound values are refreshed automatically. If a Shroud still sounds wrong, leave it and press **Refresh default audio**.
 - **Leaving the Shroud while another tint is active:** exit is decided only by the Shroud state, so other tints such as the drunk effect do not keep ShroudCleaner active.
 - **Game updates:** ShroudCleaner checks at startup whether it still supports the current game build. If not, it switches the affected part off and shows a message in its options. After a large game update, check the options panel or log if something looks wrong.
-- **Changed map or audio settings:** if the Shroud sounds wrong, leave it and press **Refresh default audio**.
+- **Changed map or audio settings:** normal audio values are refreshed automatically. If the Shroud still sounds wrong, leave it and press **Refresh default audio**.
 - **Loading the addon inside the Shroud:** audio removal starts after you leave the Shroud once.
-- **Underwater:** not specifically supported. The Shroud may or may not remove the underwater muffle.
+- **Underwater (known behavior):** no water detection. Diving or surfacing outside the Shroud updates the saved sound values automatically. Inside an underwater Shroud, the normal underwater muffle remains; ShroudCleaner removes only the extra Shroud muffle. After leaving the Shroud, the game resets the sound to normal land audio. A land/water change during an active Shroud keeps the previous sound until you leave.
 
 ## Documentation
 

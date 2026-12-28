@@ -2,7 +2,11 @@
 
 Use the [latest release](https://github.com/crystal8194/ShroudCleaner/releases/latest) if you can. Versions before 1.5.1.0 have no download.
 
-## [1.4.1.0](https://github.com/crystal8194/ShroudCleaner/releases/tag/1.4.1.0) — 2026-12-28 (current release)
+## [1.4.2.0](https://github.com/crystal8194/ShroudCleaner/releases/tag/1.4.2.0) — 2026-12-28 (current release)
+
+- Sound values are refreshed every 250 ms outside Shroud. Diving, surfacing and map changes are noticed before your next Shroud.
+
+## [1.4.1.0](https://github.com/crystal8194/ShroudCleaner/releases/tag/1.4.1.0) — 2026-12-28
 
 **The big rework.** ShroudCleaner got a new core, with a new way to detect Shroud, remove the tint and restore your sound.
 
