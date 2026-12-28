@@ -30,6 +30,7 @@ The addon creates `addons\ShroudCleaner\` for its settings and log.
 | `Remove all tints (e.g. down-state)` | off | Also removes the red down-state overlay. The drunk effect and map/weather color changes are separate and are not affected. |
 | `Remove Shroud audio muffle` | on | Restores normal audio values in the Shroud. |
 | `Refresh default audio` | button | Re-reads the normal audio values. Only outside the Shroud. |
+| `Scan again` | button | Shown outside the Shroud after the automatic audio scan gave up; retries the scan without reloading. |
 
 | Status | Meaning |
 | --- | --- |
@@ -37,7 +38,8 @@ The addon creates `addons\ShroudCleaner\` for its settings and log.
 | `active (all tints)` / `ready (all tints)` | The same, with the all-tints option on. |
 | `preparing` | Still reading the normal sound values. |
 | `preparing (baseline not ready)` | The normal sound values read so far are not usable yet. Retried automatically. |
-| `unavailable (reload addon)` | The sound values were not found after six tries. |
+| `unavailable (scan failed)` | The sound values were not found after six tries; use `Scan again` or reload the addon. |
+| `unavailable (game update)` | The sound part does not support the current game build; tint removal still works. |
 | `disabled` | Switched off. |
 
 Settings are saved immediately in `addons\ShroudCleaner\ShroudCleaner.ini` (`fix_tint`, `fix_all_tints`, `fix_audio`; `0` or `1`).
