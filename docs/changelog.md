@@ -1,8 +1,15 @@
 # Changelog
 
-Use the [latest release](https://github.com/crystal8194/ShroudCleaner/releases/latest) if you can. Versions from 1.5.1.0 on are still [available for download](https://github.com/crystal8194/ShroudCleaner/releases). Versions before 1.5.1.0 have no download.
+Use the [latest release](https://github.com/crystal8194/ShroudCleaner/releases/latest) if you can. Versions from 1.5.1.0 on are still [available for download](https://github.com/crystal8194/ShroudCleaner/releases) ([how to go back](troubleshooting.md#going-back-to-an-older-version)). Versions before 1.5.1.0 have no download.
 
-## [1.5.1.0](https://github.com/crystal8194/ShroudCleaner/releases/tag/1.5.1.0) — 2026-12-28 (current release)
+## [1.5.1.1](https://github.com/crystal8194/ShroudCleaner/releases/tag/1.5.1.1) — 2026-12-28 (current release)
+
+- Stricter checks before anything is written.
+- Improved update compatibility: ShroudCleaner now finds moved values more reliably after a game update.
+- The addon version is written to the log.
+- New help page and MIT license.
+
+## [1.5.1.0](https://github.com/crystal8194/ShroudCleaner/releases/tag/1.5.1.0) — 2026-12-28
 
 **The rework is complete.** This version combines the new core from 1.4 with protection against game updates.
 
