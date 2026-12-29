@@ -1,78 +1,90 @@
 # ShroudCleaner
 
-ShroudCleaner is a small, client-side [Nexus](https://raidcore.gg/) addon for Guild Wars 2. It removes the Necromancer's Shroud tint and muffled Shroud audio while keeping the green screen-edge border.
+[![Latest release](https://img.shields.io/github/v/release/crystal8194/ShroudCleaner?label=latest%20release)](https://github.com/crystal8194/ShroudCleaner/releases/latest)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+[![Requires Nexus](https://img.shields.io/badge/requires-Nexus-4c9a2a)](https://raidcore.gg/)
 
-> Fan-made addon. Use at your own risk and check that it fits the current third-party policy for your region. Guild Wars 2 is a trademark of NCSOFT Corporation / ArenaNet; this project is unofficial and not affiliated with or endorsed by them.
+**Enjoy your deathly Shroud without the green tint and muffled sound effect.**
 
-## Why this addon exists
+![left: without addon, right: with addon](docs/images/shroud-comparison.jpg)
 
-The Shroud is supposed to feel dramatic, but the full-screen color overlay and muffled sound can make it harder to see and hear what is happening. ShroudCleaner keeps the green border and the Shroud atmosphere, while making the screen and sound feel normal again.
+You play a Necromancer and enter your Shroud. Suddenly, everything is green and sounds like you have cotton in your ears.
 
-It is intentionally lightweight and stays inside Nexus: no game files are modified, and no separate overlay or updater is installed.
+ShroudCleaner removes both effects, and you can switch each one on or off separately. The green screen border stays, so you always know when you're in Shroud.
 
-## What it does
-
-- Removes the Shroud's full-screen tint while keeping the green screen-edge border.
-- Removes the Shroud's audio muffle by restoring the normal audio values.
-- Lets you switch tint removal and audio removal independently, even while inside the Shroud.
-- Offers an optional **Remove all tints (e.g. down-state)** mode for the game's generic full-screen tint overlays, such as the red down-state overlay.
-- Uses Nexus's normal options panel and update mechanism; there is no separate app to run.
-
-Tested with Reaper and Ritualist in open world, cities and fractals. Other elite specializations, such as Harbinger, are untested.
-
-## Requirements
-
-- Guild Wars 2
-- [Nexus](https://raidcore.gg/)
-
-**Nexus is required.** Guild Wars 2 does not load arbitrary DLLs from `addons` by itself. ShroudCleaner is a Nexus addon and has no standalone loader, overlay UI or updater. Nexus provides the in-game options panel and checks GitHub releases for updates.
-
-## Installation
-
-1. Install and set up [Nexus](https://raidcore.gg/).
-2. Download `ShroudCleaner.dll` from the [latest release](https://github.com/crystal8194/ShroudCleaner/releases/latest).
-3. Put `ShroudCleaner.dll` directly into `Guild Wars 2\addons\`.
-4. Start Guild Wars 2, or load the addon in Nexus.
-
-The addon creates `Guild Wars 2\addons\ShroudCleaner\` for its settings and log. Settings are stored in `ShroudCleaner.ini` inside that folder; manual edits apply after reloading the addon or restarting the game.
-
-## Options
-
-| Option | Default | Effect |
+| In Shroud | Without ShroudCleaner | With ShroudCleaner |
 | --- | --- | --- |
-| `Remove Shroud tint` | on | Removes the full-screen tint in the Shroud. |
-| `Remove all tints (e.g. down-state)` | off | Also removes the red down-state overlay. The drunk effect and map/weather color changes are separate and are not affected. |
-| `Remove Shroud audio muffle` | on | Restores the normal audio values in the Shroud. |
-| `Refresh default audio` | button | Re-reads the normal audio values. Shown only outside the Shroud. |
-| `Scan again` | button | Retries the audio scan after the automatic attempts stopped. Shown only outside the Shroud. |
+| 👀 **Screen** | Green tint over everything | Tyria in its normal colors |
+| 🔊 **Sound** | Voices, skills and effects are muffled | Loud and clear |
+| 🟩 **Green screen border** | Visible | Still visible |
 
-The options panel also shows whether the addon is ready, active, preparing, disabled, or unavailable (details are in the log).
+⬇️ **[Download the latest version](https://github.com/crystal8194/ShroudCleaner/releases/latest)** · [Help](docs/troubleshooting.md) · [What's new](docs/changelog.md)
 
-## Good to know
+## 🚀 Get started
 
-- **Underwater Shroud:** the Shroud muffle is removed, but the normal underwater muffle remains. There is no water detection and no separate water-muffle option.
-- **Drunk effect:** the drunk blue tint and wobble are a separate effect and stay unchanged with `Remove all tints` on or off.
-- **`baseline updated` log lines:** expected when the game changes sound values (map, water or audio changes); these lines are informational, not errors. The log is truncated on load.
-- **Map or audio changes:** normal audio values are refreshed automatically. If the Shroud still sounds wrong after changing maps or audio settings, leave the Shroud and press `Refresh default audio`.
-- **Game updates:** at load, ShroudCleaner checks that it supports the current game build. If not, it disables itself and shows a message in its options. After a major game update, check the panel or log if something looks wrong.
+You need Guild Wars 2 on Windows and the free addon loader [Nexus](https://raidcore.gg/).
 
-See [Troubleshooting and known behavior](docs/troubleshooting.md) for the full, plain-language list.
+1. Install [Nexus](https://raidcore.gg/) if you don't have it yet.
+2. Download `ShroudCleaner.dll` from the [latest release](https://github.com/crystal8194/ShroudCleaner/releases/latest).
+3. Drop it into the `addons` folder inside your Guild Wars 2 folder.
+4. Start the game, enter Shroud and enjoy the view.
 
-## Version history
+That's it, no setup needed. Nexus can also install new versions for you.
 
-The release history is documented in the [Changelog](docs/changelog.md). Versions from 1.5.1.0 on are available from the [releases page](https://github.com/crystal8194/ShroudCleaner/releases); versions before 1.5.1.0 have no download. Only the current release is intended for normal use; older versions are not supported.
+## 🎛️ Options
 
-## Documentation
+All options are in Nexus and can be changed at any time. If you turn one off while in Shroud, you may only notice it from your next Shroud on.
 
-- [Troubleshooting and known behavior](docs/troubleshooting.md)
-- [Changelog](docs/changelog.md)
+| Option | Default | What it does |
+| --- | --- | --- |
+| **Remove Shroud tint** | On | Removes the green tint in Shroud. |
+| **Remove Shroud audio muffle** | On | Takes the cotton out of your ears. Sound stays clear. |
+| **Remove all tints (e.g. down-state)** | Off | Also removes other tints, like the red one when you're downed. You still have to get back up yourself. 😉 |
 
-## License
+## 💡 Good to know
 
-ShroudCleaner is released under the [MIT License](LICENSE). Third-party licenses are in `licenses/`.
+- **Which Shrouds work?** Reaper and Ritualist are tested in open world, cities, fractals and story instances. The others are still waiting for a brave volunteer.
+- **Shroud sounds wrong?** Leave Shroud, wait a few seconds and go back in.
+- **Loaded the addon while in Shroud?** The green tint disappears right away. Clear sound follows with your next Shroud.
+- **After a game update,** ShroudCleaner checks at startup whether it still recognizes the game. If something doesn't match, it switches the affected part off and tells you in its options.
+- **Other game effects stay as they are.** ShroudCleaner only removes what Shroud adds on top:
+  - **Underwater still sounds like underwater.** Only the extra Shroud muffle is gone. 🐟
+  - **Drunk is still drunk.** Blue tint and wobbly screen stay unchanged. 🍺
+  - **Maps and weather keep their colors,** even with **Remove all tints** turned on. 🌦️
 
-## Credits
+- **Isn't there a game option for this?** Partly. Turning off **Color Tint** in the post-processing settings removes the green tint, but also the warm light in Lion's Arch, the blue tint underwater and the one when you're drunk. It also doesn't help with the muffled sound. ShroudCleaner only removes the green and leaves the rest of Tyria as colorful as it is.
 
-- ImGui 1.80 (Nexus fork), MIT: `licenses/ImGui-LICENSE.txt`
-- Nexus API, MIT: `licenses/Nexus-API-LICENSE.txt`
-- Author: crystaL
+More answers: [Help and known behavior](docs/troubleshooting.md).
+
+## 🧪 Testers wanted
+
+Do you play Harbinger or another Shroud that isn't on the list?
+
+Take ShroudCleaner for a spin and [send me a short test report](https://github.com/crystal8194/ShroudCleaner/issues/new?template=test_report.yml). "Works fine" is just as helpful as a bug report. I'd like to know:
+
+- Which specialization did you play?
+- Was the green tint gone?
+- Was the sound clear?
+
+## 🛡️ Is it safe to use?
+
+ShroudCleaner is a fan project. It is not made, approved or supported by ArenaNet, and **you use it at your own risk**. Please check ArenaNet's current policy on third-party programs yourself.
+
+What it does, technically:
+
+- It changes a few display and sound values in game memory while you play. Game files and program code stay untouched.
+- It does not automate anything and sends no data anywhere. Update checks are done by Nexus.
+- It costs about one microsecond per frame in Shroud.
+- The source code is currently not public.
+
+## 🐛 Found a bug or have an idea?
+
+[Open an issue](https://github.com/crystal8194/ShroudCleaner/issues/new/choose) and describe what you did, what happened and which elite specialization you played. Describe how to reproduce the problem instead.
+
+## License and credits
+
+Made by crystaL with the help of AI tools. Every change is tested in-game by a real human (me).
+
+Released under the [MIT License](LICENSE). ShroudCleaner uses the [Nexus API](licenses/Nexus-API-LICENSE.txt) and [Dear ImGui](licenses/ImGui-LICENSE.txt), both also MIT.
+
+Guild Wars 2 is a trademark of NCSOFT Corporation / ArenaNet. This project is unofficial and not affiliated with either.

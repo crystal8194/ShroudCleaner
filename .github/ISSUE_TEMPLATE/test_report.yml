@@ -1,0 +1,36 @@
+name: Test report
+description: Tell me how ShroudCleaner works with your Shroud, even if everything is fine
+labels: [test report]
+body:
+  - type: input
+    id: spec
+    attributes:
+      label: Which specialization did you play?
+      placeholder: Harbinger
+    validations:
+      required: true
+  - type: dropdown
+    id: tint
+    attributes:
+      label: Was the green tint gone?
+      options: ["Yes, completely", "Partly", "No", "Not tested"]
+    validations:
+      required: true
+  - type: dropdown
+    id: sound
+    attributes:
+      label: Was the sound clear?
+      options: ["Yes, completely", "Partly", "No", "Not tested"]
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: ShroudCleaner version
+      description: Shown in the Nexus addon list.
+      placeholder: 1.6.1.0
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else?
+      description: For example where you tested it or what looked or sounded odd.

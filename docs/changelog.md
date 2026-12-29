@@ -2,7 +2,13 @@
 
 Use the [latest release](https://github.com/crystal8194/ShroudCleaner/releases/latest) if you can. Versions from 1.5.1.0 on are still [available for download](https://github.com/crystal8194/ShroudCleaner/releases) ([how to go back](troubleshooting.md#going-back-to-an-older-version)). Versions before 1.5.1.0 have no download.
 
-## [1.6.0.2](https://github.com/crystal8194/ShroudCleaner/releases/tag/1.6.0.2) — 2026-12-29 (current release)
+## [1.6.1.0](https://github.com/crystal8194/ShroudCleaner/releases/tag/1.6.1.0) — 2026-12-29 (current release)
+
+- Removed the **Refresh default audio** button, it's deprecated since 1.4.2.0.
+- The audio status no longer shows `active` if the sound cannot be restored.
+- Name and description in Nexus now match GitHub.
+
+## [1.6.0.2](https://github.com/crystal8194/ShroudCleaner/releases/tag/1.6.0.2) — 2026-12-29
 
 Finished version of 1.6. Tint and sound work exactly as in 1.6.0.0.
 

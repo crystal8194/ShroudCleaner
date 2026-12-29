@@ -1,0 +1,35 @@
+name: Problem report
+description: Something does not work as expected
+labels: [bug]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: What did you expect and what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: How to reproduce
+      description: What did you do, step by step?
+      placeholder: |-
+        1. ...
+        2. ...
+        3. ...
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: ShroudCleaner version
+      description: Shown in the Nexus addon list.
+      placeholder: 1.6.1.0
+    validations:
+      required: true
+  - type: input
+    id: spec
+    attributes:
+      label: Elite specialization and map
+      placeholder: Reaper, Lion's Arch
