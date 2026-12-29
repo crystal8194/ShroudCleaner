@@ -2,7 +2,12 @@
 
 Use the [latest release](https://github.com/crystal8194/ShroudCleaner/releases/latest) if you can. Versions from 1.5.1.0 on are still [available for download](https://github.com/crystal8194/ShroudCleaner/releases) ([how to go back](troubleshooting.md#going-back-to-an-older-version)). Versions before 1.5.1.0 have no download.
 
-## [1.5.1.2](https://github.com/crystal8194/ShroudCleaner/releases/tag/1.5.1.2) — 2026-12-28 (current release)
+## [1.6.0.0](https://github.com/crystal8194/ShroudCleaner/releases/tag/1.6.0.0) — 2026-12-29 (current release)
+
+- ShroudCleaner now only handles sound values that Shroud really uses.
+- Gliding, mount dashes, being drunk and similar effects change other sound values. Earlier versions saved those too and kept updating them for nothing. Now they are ignored.
+
+## [1.5.1.2](https://github.com/crystal8194/ShroudCleaner/releases/tag/1.5.1.2) — 2026-12-28
 
 - Gliding, mount dashes, being drunk and similar effects no longer fill your log file. They only caused updates of saved sound values that Shroud does not need.
 

@@ -8,7 +8,7 @@ ShroudCleaner is a small, client-side [Nexus](https://raidcore.gg/) addon for Gu
 
 The Shroud is supposed to feel dramatic, but the full-screen color overlay and muffled sound can make it harder to see and hear what is happening. ShroudCleaner keeps the green border and the Shroud atmosphere, while making the screen and sound feel normal again.
 
-It is intentionally lightweight and stays inside Nexus: no game files are modified, no separate overlay or updater is installed, and there is no water detection.
+It is intentionally lightweight and stays inside Nexus: no game files are modified, and no separate overlay or updater is installed.
 
 ## What it does
 
@@ -16,9 +16,9 @@ It is intentionally lightweight and stays inside Nexus: no game files are modifi
 - Removes the Shroud's audio muffle by restoring the normal audio values.
 - Lets you switch tint removal and audio removal independently, even while inside the Shroud.
 - Offers an optional **Remove all tints (e.g. down-state)** mode for the game's generic full-screen tint overlays, such as the red down-state overlay.
-- Uses Nexus's normal options panel and GitHub update mechanism; there is no separate app to run.
+- Uses Nexus's normal options panel and update mechanism; there is no separate app to run.
 
-Tested with Reaper and Ritualist in open world, cities and fractals. Other Shrouds (e.g. Harbinger) are untested.
+Tested with Reaper and Ritualist in open world, cities and fractals. Other elite specializations, such as Harbinger, are untested.
 
 ## Requirements
 
@@ -34,7 +34,7 @@ Tested with Reaper and Ritualist in open world, cities and fractals. Other Shrou
 3. Put `ShroudCleaner.dll` directly into `Guild Wars 2\addons\`.
 4. Start Guild Wars 2, or load the addon in Nexus.
 
-The addon creates `Guild Wars 2\addons\ShroudCleaner\` for its settings and log. Settings are also stored in `ShroudCleaner.ini` (`fix_tint`, `fix_all_tints`, `fix_audio`); manual edits apply after reloading the addon or restarting the game.
+The addon creates `Guild Wars 2\addons\ShroudCleaner\` for its settings and log. Settings are stored in `ShroudCleaner.ini` inside that folder; manual edits apply after reloading the addon or restarting the game.
 
 ## Options
 
@@ -46,7 +46,7 @@ The addon creates `Guild Wars 2\addons\ShroudCleaner\` for its settings and log.
 | `Refresh default audio` | button | Re-reads the normal audio values. Shown only outside the Shroud. |
 | `Scan again` | button | Retries the audio scan after the automatic attempts stopped. Shown only outside the Shroud. |
 
-The options panel also shows the current status (`ready`, `active`, `preparing`, `disabled`, or an `unavailable ...` reason with details in the log).
+The options panel also shows whether the addon is ready, active, preparing, disabled, or unavailable (details are in the log).
 
 ## Good to know
 
