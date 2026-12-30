@@ -27,7 +27,7 @@ Finished version of 1.6. Tint and sound work exactly as in 1.6.0.0.
 
 ## [1.5.1.2](https://github.com/crystal8194/ShroudCleaner/releases/tag/1.5.1.2) — 2026-12-28
 
-- Gliding, mount dashes, being drunk and similar effects no longer add log entries. They only changed saved sound values that Shroud does not need.
+- Gliding, mount dashes, being drunk and similar effects no longer add log entries. They change different sound values that are not needed for the Shroud muffle effect.
 
 ## [1.5.1.1](https://github.com/crystal8194/ShroudCleaner/releases/tag/1.5.1.1) — 2026-12-28
 
