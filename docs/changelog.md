@@ -22,12 +22,12 @@ Finished version of 1.6. Tint and sound work exactly as in 1.6.0.0.
 
 ## [1.6.0.0](https://github.com/crystal8194/ShroudCleaner/releases/tag/1.6.0.0) — 2026-12-29
 
-- ShroudCleaner now only handles sound values that Shroud really uses.
-- Gliding, mount dashes, being drunk and similar effects change other sound values. Earlier versions saved those too and kept updating them for nothing. Now they are ignored.
+- ShroudCleaner now only handles sound values that Shroud actually uses.
+- Gliding, mount dashes, being drunk and similar effects change different sound values. Earlier versions saved those too and kept updating them for nothing. Now they are ignored.
 
 ## [1.5.1.2](https://github.com/crystal8194/ShroudCleaner/releases/tag/1.5.1.2) — 2026-12-28
 
-- Gliding, mount dashes, being drunk and similar effects no longer fill your log file. They only caused updates of saved sound values that Shroud does not need.
+- Gliding, mount dashes, being drunk and similar effects no longer add log entries. They only changed saved sound values that Shroud does not need.
 
 ## [1.5.1.1](https://github.com/crystal8194/ShroudCleaner/releases/tag/1.5.1.1) — 2026-12-28
 
@@ -43,7 +43,7 @@ Finished version of 1.6. Tint and sound work exactly as in 1.6.0.0.
 - After a game update, ShroudCleaner searches for moved tint and sound values by itself. If it cannot find them safely, it switches the affected part off and shows you why. Earlier versions could not tell that a value had moved.
 - The Shroud state is checked at startup too, but cannot be searched for.
 - Searching for sound values runs in the background at low priority and is repeated if it fails or finds too little.
-- New: **Scan again** button.
+- New: **Scan again** button. It only appears when automatic scanning gives up.
 
 ## [1.4.2.0](https://github.com/crystal8194/ShroudCleaner/releases/tag/1.4.2.0) — 2026-12-28
 
