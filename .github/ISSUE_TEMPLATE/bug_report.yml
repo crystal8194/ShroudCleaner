@@ -29,6 +29,12 @@ body:
     validations:
       required: true
   - type: input
+    id: gw2_build
+    attributes:
+      label: Guild Wars 2 build
+      description: Shown on the login screen (bottom right) or in Options (bottom left).
+      placeholder: "123456"
+  - type: input
     id: spec
     attributes:
       label: Elite specialization and map

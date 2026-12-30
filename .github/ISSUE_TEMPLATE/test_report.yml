@@ -29,6 +29,12 @@ body:
       label: ShroudCleaner version
       description: Shown in the Nexus addon list.
       placeholder: 1.6.1.1
+  - type: input
+    id: gw2_build
+    attributes:
+      label: Guild Wars 2 build
+      description: Shown on the login screen (bottom right) or in Options (bottom left).
+      placeholder: "123456"
   - type: textarea
     id: notes
     attributes:

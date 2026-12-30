@@ -81,7 +81,7 @@ What it does, technically:
 
 ## 🐛 Found a bug or have an idea?
 
-[Open an issue](https://github.com/crystal8194/ShroudCleaner/issues/new/choose) and describe what you did, what happened and which elite specialization you played. Describe how to reproduce the problem instead.
+[Open an issue](https://github.com/crystal8194/ShroudCleaner/issues/new/choose) and describe how to reproduce the problem, what happened and which elite specialization you played.
 
 ## License and credits
 
