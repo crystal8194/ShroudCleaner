@@ -22,7 +22,7 @@ ShroudCleaner needs [Nexus](https://raidcore.gg/). Put `ShroudCleaner.dll` direc
 - **Shroud sounds wrong:** leave Shroud, wait a few seconds and enter again. The addon reads your normal sound again each time you leave Shroud.
 - **Your first Shroud is still muffled:** this happens if you load the addon while you are in Shroud, or enter it before the status shows `ready`. The next Shroud is clear.
 - **It is still muffled underwater:** Guild Wars 2 always muffles sound underwater. ShroudCleaner only removes the extra Shroud muffle.
-- **The underwater muffle is gone after leaving Shroud:** the game does this itself, also without ShroudCleaner. It returns the next time you dive.
+- **The underwater muffle is gone after leaving Shroud:** this is normal game behavior, not from the addon. It returns the next time you dive.
 - **You dive or surface while in Shroud:** the sound stays as it was until you leave Shroud.
 
 ## Tint

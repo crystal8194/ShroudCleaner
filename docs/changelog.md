@@ -5,6 +5,7 @@ Use the [latest release](https://github.com/crystal8194/ShroudCleaner/releases/l
 ## [1.6.1.1](https://github.com/crystal8194/ShroudCleaner/releases/tag/1.6.1.1) — 2026-12-30 (current release)
 
 - Reworked logging and made error messages clearer.
+- **Remove all tints** can now only be enabled together with **Remove Shroud tint**.
 
 ## [1.6.1.0](https://github.com/crystal8194/ShroudCleaner/releases/tag/1.6.1.0) — 2026-12-29
 

@@ -41,7 +41,7 @@ All options are in Nexus and can be changed at any time. If you turn one off whi
 | --- | --- | --- |
 | **Remove Shroud tint** | On | Removes the green tint in Shroud. |
 | **Remove Shroud audio muffle** | On | Takes the cotton out of your ears. Sound stays clear. |
-| **Remove all tints (e.g. down-state)** | Off | Also removes other tints, like the red one when you're downed. You still have to get back up yourself. 😉 |
+| **Remove all tints (e.g. down-state)** | Off | Requires **Remove Shroud tint**. Also removes other tints, like the red one when you're downed. You still have to get back up yourself. 😉 |
 
 ## 💡 Good to know
 
