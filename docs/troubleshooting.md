@@ -43,11 +43,7 @@ This check cannot detect every change. If the game crashes or behaves strangely 
 
 ## Going back to an older version
 
-The latest version is the better choice. If you still want an older one, you can download every version from 1.5.1.0 on from the [releases page](https://github.com/crystal8194/ShroudCleaner/releases).
-
-1. Turn off automatic updates for ShroudCleaner in its Nexus addon settings. Otherwise Nexus installs the latest version again.
-2. Close the game.
-3. Replace `ShroudCleaner.dll` in the `addons` folder with the older one.
+Older versions are listed on the [releases page](https://github.com/crystal8194/ShroudCleaner/releases) without a download. Please use the [latest release](https://github.com/crystal8194/ShroudCleaner/releases/latest).
 
 If the latest version gave you trouble, please [tell me what happened](https://github.com/crystal8194/ShroudCleaner/issues/new/choose), so I can fix it.
 

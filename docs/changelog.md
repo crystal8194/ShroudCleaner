@@ -1,8 +1,12 @@
 # Changelog
 
-Use the [latest release](https://github.com/crystal8194/ShroudCleaner/releases/latest) if you can. Versions from 1.5.1.0 on are still [available for download](https://github.com/crystal8194/ShroudCleaner/releases) ([how to go back](troubleshooting.md#going-back-to-an-older-version)). Versions before 1.5.1.0 have no download.
+Use the [latest release](https://github.com/crystal8194/ShroudCleaner/releases/latest). Older versions are listed on the [releases page](https://github.com/crystal8194/ShroudCleaner/releases) without a download.
 
-## [1.6.1.0](https://github.com/crystal8194/ShroudCleaner/releases/tag/1.6.1.0) — 2026-12-29 (current release)
+## [1.6.1.1](https://github.com/crystal8194/ShroudCleaner/releases/tag/1.6.1.1) — 2026-12-30 (current release)
+
+- Reworked logging and made error messages clearer.
+
+## [1.6.1.0](https://github.com/crystal8194/ShroudCleaner/releases/tag/1.6.1.0) — 2026-12-29
 
 - Removed the **Refresh default audio** button, it's deprecated since 1.4.2.0.
 - The audio status no longer shows `active` if the sound cannot be restored.
