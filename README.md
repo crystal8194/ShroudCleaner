@@ -6,9 +6,11 @@
 
 **Enjoy your deathly Shroud without the green tint and muffled sound effect.**
 
-![left: without addon, right: with addon](docs/images/shroud-comparison.jpg)
-
 You play a Necromancer and enter your Shroud. Suddenly, everything is green and sounds like you have cotton in your ears.
+
+<p align="center">
+  <img src="docs/images/shroud-comparison.jpg" alt="Left: without addon, right: with addon" width="100%">
+</p>
 
 ShroudCleaner removes both effects, and you can switch each one on or off separately. The green screen border stays, so you always know when you're in Shroud.
 
@@ -83,7 +85,7 @@ What it does, technically:
 
 ## License and credits
 
-Made by crystaL with the help of AI tools. Every change is tested in-game by a real human (me).
+Made by crystaL with the help of local AI tools. Every change is tested in-game by a real human (me).
 
 Released under the [MIT License](LICENSE). ShroudCleaner uses the [Nexus API](licenses/Nexus-API-LICENSE.txt) and [Dear ImGui](licenses/ImGui-LICENSE.txt), both also MIT.
 
